@@ -1,0 +1,7 @@
+com\example\models\CompetitorDTO.class
+com\example\models\Vehicle.class
+com\example\PersistenceManager.class
+com\example\models\Competitor.class
+com\example\models\Product.class
+com\example\services\CompetitorService.class
+com\example\RestApplication.class

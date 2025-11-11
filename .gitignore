@@ -1,0 +1,69 @@
+# =======================================
+# Java / Maven / GlassFish Gitignore
+# =======================================
+
+# Compiled class files
+*.class
+*.war
+*.ear
+*.jar
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+dependency-reduced-pom.xml
+release.properties
+
+# Eclipse / NetBeans / VSCode / IntelliJ
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+nbproject/private/
+nbbuild/
+dist/
+build/
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# GlassFish / Payara / WildFly temp
+*.db
+.derby/
+domain1/
+generated/
+logs/
+autodeploy/
+config/
+
+# Environment and secrets
+*.env
+*.key
+*.pem
+*.crt
+
+# Ignore credentials and persistence if contains sensitive info
+**/persistence.xml.backup
+**/persistence_local.xml
+
+# Node / npm (por si usas front o cliente JS)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
